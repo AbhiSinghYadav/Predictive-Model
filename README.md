@@ -1,17 +1,16 @@
 **Predictive Model using Scikit-Learn**
 
 **Overview**
-This project demonstrates how to build a simple predictive machine learning model using Python and Scikit-Learn. The goal is to preprocess a dataset, train predictive models, and evaluate their performance using standard evaluation metrics.
-This project was completed as part of a Data Science Internship task.
+This project demonstrates how to build a simple predictive machine learning model using Python and Scikit-Learn. The goal is to preprocess a dataset, train predictive models, and evaluate their performance using standard evaluation metrics.This project was completed as part of a Data Science Internship task.
 
 **Project Objectives**
-Perform data preprocessing
-Handle missing values
-Encode categorical variables
-Split dataset into training and testing sets
-Train machine learning models
-Evaluate model performance using metrics
-Visualize model results
+1.Perform data preprocessing
+2.Handle missing values
+3.Encode categorical variables
+4.Split dataset into training and testing sets
+5.Train machine learning models
+6.Evaluate model performance using metrics
+7.Visualize model results
 
 **Technologies Used**
 Python
@@ -23,7 +22,7 @@ Seaborn
 Jupyter Notebook
 
 Project Workflow
-**1. Data Preprocessing**
+**1. Data Preprocessing-**
 The dataset was cleaned and prepared for machine learning.
 
 Steps performed:
