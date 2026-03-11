@@ -13,12 +13,12 @@ This project demonstrates how to build a simple predictive machine learning mode
 7.Visualize model results
 
 **Technologies Used**
-Python
-Pandas
-NumPy
-Scikit-Learn
-Matplotlib
-Seaborn
+Python,
+Pandas,
+NumPy,
+Scikit-Learn,
+Matplotlib,
+Seaborn,
 Jupyter Notebook
 
 Project Workflow
@@ -26,8 +26,8 @@ Project Workflow
 The dataset was cleaned and prepared for machine learning.
 
 Steps performed:
-Checked for missing values
-Replaced missing values with column mean
+Checked for missing values,
+Replaced missing values with column mean,
 Converted categorical variables into numerical format using Label Encoding
 
 **2. Data Splitting**
